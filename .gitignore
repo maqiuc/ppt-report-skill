@@ -1,0 +1,7 @@
+_live/
+__pycache__/
+*.pyc
+_preview/
+*.pptx
+~$*
+.DS_Store
